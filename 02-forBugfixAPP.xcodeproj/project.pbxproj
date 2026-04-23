@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = EAC1773F2F6A6FE10048B579 /* Build configuration list for PBXProject "01-MyfirstAPP" */;
+			buildConfigurationList = EAC1773F2F6A6FE10048B579 /* Build configuration list for PBXProject "02-forBugfixAPP" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -309,7 +309,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		EAC1773F2F6A6FE10048B579 /* Build configuration list for PBXProject "01-MyfirstAPP" */ = {
+		EAC1773F2F6A6FE10048B579 /* Build configuration list for PBXProject "02-forBugfixAPP" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EAC1774D2F6A6FE30048B579 /* Debug */,
