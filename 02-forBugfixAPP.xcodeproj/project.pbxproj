@@ -11,9 +11,9 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		EAC177462F6A6FE10048B579 /* 01-MyfirstAPP */ = {
+		EAC177462F6A6FE10048B579 /* 02-forBugfixAPP */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "01-MyfirstAPP";
+			path = "02-forBugfixAPP";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		EAC1773B2F6A6FE10048B579 = {
 			isa = PBXGroup;
 			children = (
-				EAC177462F6A6FE10048B579 /* 01-MyfirstAPP */,
+				EAC177462F6A6FE10048B579 /* 02-forBugfixAPP */,
 				EAC177452F6A6FE10048B579 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -61,7 +61,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				EAC177462F6A6FE10048B579 /* 01-MyfirstAPP */,
+				EAC177462F6A6FE10048B579 /* 02-forBugfixAPP */,
 			);
 			name = "01-MyfirstAPP";
 			packageProductDependencies = (

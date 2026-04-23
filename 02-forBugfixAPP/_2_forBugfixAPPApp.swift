@@ -1,6 +1,6 @@
 //
-//  _1_MyfirstAPPApp.swift
-//  01-MyfirstAPP
+//  _2_forBugfixAPPApp.swift
+//  02-forBugfixAPP
 //
 //  Created by 大石智広 on 2026/03/18.
 //
@@ -8,7 +8,7 @@
 import SwiftUI
 
 @main
-struct _1_MyfirstAPPApp: App {
+struct _2_forBugfixAPPApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
